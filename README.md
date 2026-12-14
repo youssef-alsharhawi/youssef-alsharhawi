@@ -38,12 +38,25 @@ I'm growing toward AI engineering through hands-on work with Python, business in
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Tools |
-| --- | --- | --- |
-| [Retail Sales Analytics](https://github.com/youssef-alsharhawi/retail-sales-analytics) | End-to-end retail analysis, from data creation and cleaning to business insights and reporting. | Python · Excel · Power BI |
-| [Real Estate Analytics System](https://github.com/youssef-alsharhawi/Real-Estate-Analytics-System) | Desktop app for managing property records and exploring real estate statistics. | Python · CustomTkinter · JSON |
-| [Retail Sales Performance Analytics](https://github.com/youssef-alsharhawi/Retail-Sales-Performance-Analytics) | Multi-page dashboard for sales, customer, product, location, and profitability analysis. | Power BI · DAX |
-| [Club Master](https://github.com/youssef-alsharhawi/club-master) | Football club management desktop app built as a Python OOP learning project. | Python · Tkinter · JSON |
+### [Retail Sales Analytics](https://github.com/youssef-alsharhawi/retail-sales-analytics)
+
+End-to-end retail analysis, from data creation and cleaning to business insights and reporting.  
+**Tools:** Python · Excel · Power BI
+
+### [Real Estate Analytics System](https://github.com/youssef-alsharhawi/Real-Estate-Analytics-System)
+
+Desktop app for managing property records and exploring real estate statistics.  
+**Tools:** Python · CustomTkinter · JSON
+
+### [Retail Sales Performance Analytics](https://github.com/youssef-alsharhawi/Retail-Sales-Performance-Analytics)
+
+Multi-page dashboard for sales, customer, product, location, and profitability analysis.  
+**Tools:** Power BI · DAX
+
+### [Club Master](https://github.com/youssef-alsharhawi/club-master)
+
+Football club management desktop app built as a Python OOP learning project.  
+**Tools:** Python · Tkinter · JSON
 
 ## 📌 How I Work
 
