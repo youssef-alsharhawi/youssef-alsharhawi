@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Youssef Al-Sharhawi 👋
 
-<!--
-**youssef-alsharhawi/youssef-alsharhawi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI Engineer and Data Analyst based in Egypt. I build practical analytics projects and Python applications that turn data into clear insights and useful tools.
 
-Here are some ideas to get you started:
+## Focus Areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Data analysis and business intelligence
+- Interactive dashboards and KPI reporting
+- Python applications and data workflows
+
+## Featured Projects
+
+- [Retail Sales Analytics](https://github.com/youssef-alsharhawi/retail-sales-analytics) — End-to-end analysis workflow using Python, Excel, and Power BI, from data preparation to business insights.
+- [Retail Sales Performance Analytics](https://github.com/youssef-alsharhawi/Retail-Sales-Performance-Analytics) — Power BI dashboard exploring sales, customers, products, locations, and profitability.
+- [Real Estate Analytics System](https://github.com/youssef-alsharhawi/Real-Estate-Analytics-System) — Python desktop application for managing properties and viewing real estate statistics.
+
+## Tools
+
+Python · Pandas · NumPy · Excel · Power BI · DAX · CustomTkinter · Matplotlib · Git
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/youssef-al-sharhawi/) · [GitHub](https://github.com/youssef-alsharhawi)
